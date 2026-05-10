@@ -1,0 +1,14 @@
+C:\Users\Brahams\hft-trading-platform\backend\target\release\deps\serde-39480f5f5209428a.d: C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\Brahams\hft-trading-platform\backend\target\release\build\serde-988666943fd457ae\out/private.rs
+
+C:\Users\Brahams\hft-trading-platform\backend\target\release\deps\libserde-39480f5f5209428a.rlib: C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\Brahams\hft-trading-platform\backend\target\release\build\serde-988666943fd457ae\out/private.rs
+
+C:\Users\Brahams\hft-trading-platform\backend\target\release\deps\libserde-39480f5f5209428a.rmeta: C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs C:\Users\Brahams\hft-trading-platform\backend\target\release\build\serde-988666943fd457ae\out/private.rs
+
+C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs:
+C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs:
+C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs:
+C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs:
+C:\Users\Brahams\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs:
+C:\Users\Brahams\hft-trading-platform\backend\target\release\build\serde-988666943fd457ae\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Brahams\\hft-trading-platform\\backend\\target\\release\\build\\serde-988666943fd457ae\\out

@@ -1,0 +1,75 @@
+[package]
+name = "hft-trading-backend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Framework web moderno y ultra-rápido
+axum = { version = "0.7", features = ["ws", "macros"] }
+tokio = { version = "1.40", features = ["full"] }
+tower = { version = "0.4", features = ["util"] }
+tower-http = { version = "0.5", features = ["fs", "trace", "cors"] }
+
+# Serialización JSON ultra-rápida
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Database - PostgreSQL async
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono"] }
+
+# Redis para caching y pub/sub
+redis = { version = "0.26", features = ["tokio-comp", "connection-manager"] }
+
+# Authentication JWT
+jsonwebtoken = "9.3"
+bcrypt = "0.15"
+
+# UUID para IDs únicos
+uuid = { version = "1.10", features = ["serde", "v4"] }
+
+# Fechas y tiempo
+chrono = { version = "0.4", features = ["serde"] }
+
+# Logging y tracing
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Configuración
+config = "0.14"
+dotenvy = "0.15"
+
+# WebSocket
+axum-extra = { version = "0.9", features = ["typed-header"] }
+
+# Validación
+validator = { version = "0.18", features = ["derive"] }
+
+# Números decimales precisos (CRÍTICO para trading)
+rust_decimal = { version = "1.35", features = ["serde-float"] }
+rust_decimal_macros = "1.35"
+
+# Async channels para comunicación entre componentes
+tokio-stream = "0.1"
+futures = "0.3"
+
+# HTTP client
+reqwest = { version = "0.12", features = ["json"] }
+
+# Manejo de errores mejorado
+anyhow = "1.0"
+thiserror = "1.0"
+
+# Rate limiting
+governor = "0.6"
+
+[[bin]]
+name = "hft-trading-backend"
+path = "src/main.rs"
+
+[[bin]]
+name = "demo"
+path = "src/main_demo.rs"
+
+[dev-dependencies]
+# Testing
+tokio-test = "0.4"
